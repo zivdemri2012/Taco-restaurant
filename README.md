@@ -19,9 +19,14 @@ npm run dev      # development server
 npm run build    # production build in dist/
 npm run preview  # serve the production build
 npm run lint     # oxlint
+npm run publish  # build and copy the site to the repo root for GitHub Pages
 ```
 
-Pushing to `main` deploys to GitHub Pages via `.github/workflows/deploy.yml`.
+## Deploying
+
+GitHub Pages serves the repo root of `main` (Settings → Pages → Deploy from a branch).
+The source entry is `src/index.html`; the root `index.html`, `assets/` and `favicon.svg` are
+build output. After changing the site, run `npm run publish`, then commit and push.
 
 ## Before going live
 
