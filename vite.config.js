@@ -9,5 +9,6 @@ export default defineConfig({
   root: 'src',
   publicDir: '../public',
   base: '/Taco-restaurant/',
-  build: { outDir: '../dist', emptyOutDir: true },
+  // Broad browser support so older phones (e.g. iOS 13+) don't get a blank page.
+  build: { outDir: '../dist', emptyOutDir: true, target: ['es2019', 'safari13', 'chrome80', 'firefox78'], cssTarget: ['safari13', 'chrome80'] },
 })
